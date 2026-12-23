@@ -1,0 +1,10 @@
+{
+  "name": "hello",
+  "description": "/hello {이름} 으로 호출하면 \"안녕하세요 {이름}님\" 하고 인사하는 스킬",
+  "version": "0.1.0",
+  "author": {
+    "name": "Claude"
+  },
+  "keywords": ["hello", "greeting", "skill"]
+}
+
